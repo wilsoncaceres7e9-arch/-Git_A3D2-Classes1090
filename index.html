@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Índice de prácticas · My Personal Digital Space</title>
+  <meta name="description" content="Portfolio académico: índice de prácticas del módulo 1090 – Realització de projectes multimèdia interactius, curso ISE1.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="salto" href="#escritorio">Saltar al contenido principal</a>
+
+  <!--
+    Estructura del repositorio:
+      index.html, style.css
+      Practica_1/  (HTML de la práctica 1)
+      Practica_2/  (HTML de la práctica 2)
+    Cada práctica nueva va en su propia carpeta y se añade como icono en el explorador.
+  -->
+
+  <!-- 1. BARRA SUPERIOR -->
+  <header class="barra-sistema">
+    <p class="marca">MY_PERSONAL_DIGITAL_SPACE</p>
+    <p class="info-sistema">
+      <span class="led" aria-hidden="true"></span>
+      <span>SISTEMA: ISE1</span>
+      <span class="sep" aria-hidden="true">|</span>
+      <span>CURSO ACADÉMICO 2026-2027</span>
+    </p>
+  </header>
+
+  <main class="pantalla">
+
+    <!-- Rótulo -->
+    <div class="rotulo">
+      <p class="rotulo-titulo">MY PERSONAL DIGITAL SPACE</p>
+      <p class="rotulo-sub">RETRO COMPUTER · Y2K · EARLY INTERNET · WINDOWS ERA</p>
+    </div>
+
+    <!-- 2. VENTANA DE BIENVENIDA -->
+    <section class="ventana ventana-bienvenida" aria-labelledby="titulo-indice">
+      <div class="titulo" aria-hidden="true">
+        <span class="titulo-icono"></span>
+        <span class="titulo-texto">LEEME.TXT - Propiedades del sistema</span>
+        <span class="controles"><span class="ctl ctl-min"></span><span class="ctl ctl-max"></span><span class="ctl ctl-cer"></span></span>
+      </div>
+      <div class="menu" aria-hidden="true">
+        <span>Archivo</span><span>Edición</span><span>Ver</span><span>Ayuda</span>
+      </div>
+      <div class="cuerpo">
+        <h1 id="titulo-indice">Índice de prácticas</h1>
+
+        <dl class="ficha">
+          <div>
+            <dt>Módulo</dt>
+            <dd><span lang="ca">1090 – Realització de projectes multimèdia interactius</span></dd>
+          </div>
+          <div>
+            <dt>Curso</dt>
+            <dd>ISE1</dd>
+          </div>
+          <div>
+            <dt>Centro</dt>
+            <dd>Institut Tecnològic de Barcelona</dd>
+          </div>
+          <div>
+            <dt>Profesor</dt>
+            <dd>Sergio Garrido</dd>
+          </div>
+          <div>
+            <dt>Autor</dt>
+            <dd>Wilson Cáceres</dd>
+          </div>
+        </dl>
+
+        <p class="accesos-titulo">Accesos directos</p>
+        <ul class="accesos">
+          <li><a class="boton" href="https://claude.ai/new">Apuntes</a></li>
+          <li><a class="boton" href="https://github.com/wilsoncaceres7e9-arch?tab=repositories">Repositorio GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. ESCRITORIO / EXPLORADOR -->
+    <section class="ventana ventana-explorador" id="escritorio" aria-labelledby="titulo-explorador">
+      <div class="titulo" aria-hidden="true">
+        <span class="titulo-icono"></span>
+        <span class="titulo-texto">Explorador - C:\PRACTICAS</span>
+        <span class="controles"><span class="ctl ctl-min"></span><span class="ctl ctl-max"></span><span class="ctl ctl-cer"></span></span>
+      </div>
+      <div class="menu" aria-hidden="true">
+        <span>Archivo</span><span>Edición</span><span>Ver</span><span>Favoritos</span><span>Herramientas</span>
+      </div>
+      <div class="direccion" aria-hidden="true">
+        <span class="direccion-etiqueta">Dirección:</span>
+        <span class="direccion-campo">C:\PRACTICAS</span>
+      </div>
+
+      <div class="cuerpo cuerpo-explorador">
+        <h2 id="titulo-explorador">Prácticas</h2>
+
+        <!--
+          Para añadir una práctica nueva:
+          1. Crea la carpeta en la raíz (Practica_3, Practica_4...) con su HTML dentro.
+          2. Copia un <li> de esta lista y cambia el enlace y el nombre.
+          3. Actualiza el contador "objeto(s)" de abajo.
+        -->
+        <ul class="iconos">
+          <li>
+            <a class="icono" href="Practica_1/WilsonCaceresPortili.html">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+                <path d="M4 12 H18 L22 16 H44 V42 H4 Z" fill="#e8c44f" stroke="#000" stroke-width="2"/>
+                <rect x="6" y="20" width="36" height="20" fill="#f6dc7a"/>
+                <rect x="6" y="20" width="36" height="3" fill="#fff6c9"/>
+                <rect x="26" y="25" width="14" height="11" fill="#fff" stroke="#0b1f3a" stroke-width="1.5"/>
+                <rect x="26" y="25" width="14" height="3" fill="#1f4e8c"/>
+              </svg>
+              <span class="icono-nombre">Práctica 1</span>
+            </a>
+          </li>
+          <li>
+            <a class="icono" href="Practica_2/WilsonCaceresPortili.html">
+              <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+                <path d="M4 12 H18 L22 16 H44 V42 H4 Z" fill="#e8c44f" stroke="#000" stroke-width="2"/>
+                <rect x="6" y="20" width="36" height="20" fill="#f6dc7a"/>
+                <rect x="6" y="20" width="36" height="3" fill="#fff6c9"/>
+                <rect x="26" y="25" width="14" height="11" fill="#fff" stroke="#0b1f3a" stroke-width="1.5"/>
+                <rect x="26" y="25" width="14" height="3" fill="#1f4e8c"/>
+              </svg>
+              <span class="icono-nombre">Práctica 2</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="estado" aria-hidden="true">
+        <span>2 objeto(s)</span>
+        <span>Mi PC</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. VENTANA DE INFORMACIÓN INFERIOR -->
+  <footer class="pie">
+    <section class="ventana ventana-pie" aria-labelledby="titulo-pie">
+      <div class="titulo" aria-hidden="true">
+        <span class="titulo-icono"></span>
+        <span class="titulo-texto">Acerca de este sistema</span>
+        <span class="controles"><span class="ctl ctl-min"></span><span class="ctl ctl-max"></span><span class="ctl ctl-cer"></span></span>
+      </div>
+      <div class="cuerpo">
+        <h2 id="titulo-pie">Información del sistema</h2>
+        <ul class="pie-lista">
+          <li><span class="pie-etiqueta">Contacto</span> <a href="mailto:wilson.caceres.7e9@itb.cat">wilson.caceres.7e9@itb.cat</a></li>
+          <li><span class="pie-etiqueta">GitHub</span> <a href="https://github.com/wilsoncaceres7e9-arch">github.com/wilsoncaceres7e9-arch</a></li>
+          <li><span class="pie-etiqueta">Curso</span> 2026-2027</li>
+          <li><span class="pie-etiqueta">Licencia</span> Libre, de uso libre</li>
+        </ul>
+      </div>
+    </section>
+  </footer>
+
+  <!-- 6. BARRA DE TAREAS (decorativa) -->
+  <div class="tareas" aria-hidden="true">
+    <span class="inicio"><span class="inicio-marca"></span>INICIO</span>
+    <span class="tarea tarea-activa">Índice de prácticas</span>
+    <span class="tarea tarea-extra">Explorador</span>
+    <span class="bandeja"><span class="led"></span>2026-27</span>
+  </div>
+
+</body>
+</html>

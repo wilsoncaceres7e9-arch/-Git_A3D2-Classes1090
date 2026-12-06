@@ -1,0 +1,245 @@
+/*pagina*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Courier New", Courier, monospace;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #000000;
+}
+
+
+/*borde negro*/
+section, footer, .header, .logow, nav a, #search, .presentacion h1, .presentacion h2,
+.juego, .boton, .sobre-mi p, .proyectos img, .cv img, .contacto div + div {
+    border: 3px solid #000000;
+}
+
+
+
+
+
+.header, #menuprincipal, #menu, .inicio, .sobre-mi, .proyectos, .proyectos div + div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+
+
+/*imagenes*/
+.juego img, .juego iframe, .proyectos img, .cv img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+/*secciones*/
+section {
+    margin: 40px 5%;
+    padding: 40px;
+    background-color: #eeeeee;
+}
+
+
+
+
+
+/*menu*/
+
+#header {
+    padding: 20px 5% 0 5%;
+}
+
+.header {
+    padding: 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2f2f2f;
+}
+
+.logow {
+    display: flex;
+    background-color: #d9d9d9;
+}
+
+#menuprincipal, #menu {
+    list-style-type: none;
+}
+
+nav a {
+    display: inline-block;
+    padding: 5px 12px;
+    font-weight: bold;
+    background-color: #d9d9d9;
+}
+/*buscador*/
+#search {
+    width: 300px;
+    height: 30px;
+    padding-left: 10px;
+    background-color: #d9d9d9;
+}
+
+
+
+
+
+
+
+/*inicio*/
+
+.inicio {
+    background-color: #999999;
+}
+
+.presentacion {
+    flex: 1 1 35%;
+}
+
+.presentacion h1, .presentacion h2 {
+    padding: 20px;
+    color: #ffffff;
+}
+
+.presentacion h1 { 
+    background-color: #2f2f2f;
+}
+
+.presentacion h2 {
+    background-color: #4d4d4d;
+}
+
+.juego {
+    flex: 1 1 55%;
+}
+
+.juego iframe {
+    height: 450px;
+    
+}
+
+/*boton*/
+.boton {
+    flex: 0 0 160px;
+    margin-right: 100%;/*siempre abajo*/
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #000000;
+}
+
+
+
+
+
+/*sobre mi*/
+
+.sobre-mi h1 {
+    flex: 0 0 25%;
+}
+
+.sobre-mi p {
+    padding: 30px;
+    background-color: #ffffff;
+}
+
+.sobre-mi p {
+    flex: 1 1 400px;
+}
+
+
+
+
+
+
+/*proyectos*/
+
+.proyectos > h1, .proyectos > div {
+    flex: 0 0 100%;
+}
+
+.proyectos img, .proyectos a {
+    flex: 1 1 30%;
+    min-width: 0;
+}
+
+
+
+
+
+
+/*ver todos los proyectos*/
+.proyectos a {
+    position: relative;
+    
+}
+
+
+
+.proyectos a h1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 8px;
+    font-size: 1rem;
+    text-align: center;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+
+/*cv*/
+
+.cv img {
+    max-width: 900px;
+}
+
+
+/*contacto*/
+.contacto div + div {
+    padding: 30px;
+    background-color: #ffffff;
+}
+
+.contacto div + div {
+    max-width: 500px;
+}
+
+
+/*pie de pagina*/
+
+footer {
+    margin: 40px 5%;
+    padding: 20px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #2f2f2f;
+}
+
+
+
